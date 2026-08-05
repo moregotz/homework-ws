@@ -1,0 +1,23 @@
+{
+  "name": "defender-game",
+  "version": "1.0.0",
+  "description": "Browser based game",
+  "homepage": "https://github.com/moregotz/homework-ws#readme",
+  "bugs": {
+    "url": "https://github.com/moregotz/homework-ws/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moregotz/homework-ws.git"
+  },
+  "license": "ISC",
+  "author": "Moregotz",
+  "keywords": [
+    "game"
+  ],
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
