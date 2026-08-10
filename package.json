@@ -2,6 +2,9 @@
   "name": "defender-game",
   "version": "1.0.0",
   "description": "Browser based game",
+  "keywords": [
+    "game"
+  ],
   "homepage": "https://github.com/moregotz/homework-ws#readme",
   "bugs": {
     "url": "https://github.com/moregotz/homework-ws/issues"
@@ -12,9 +15,6 @@
   },
   "license": "ISC",
   "author": "Moregotz",
-  "keywords": [
-    "game"
-  ],
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
